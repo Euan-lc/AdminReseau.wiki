@@ -1,4 +1,12 @@
-How to add virtual storage space to a virtual machine in VMware Workstation Player
+# What
+
+Adding storage space to a virtual machine.
+
+# Why
+
+If the storage space allocated to the machine upon creation was not sufficient you will need to add further storage space.
+
+# How
 
 * Open VMware Workstation Player
 * Click on the virtual machine in the list on the left
