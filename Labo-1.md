@@ -1,0 +1,12 @@
+1. Use Vmware to [create a virtual machine](https://github.com/Euan-lc/AdminReseau/wiki/Create-VM-%E2%80%90-VMware-Workstation) using the disc file "VMware-VMisor-Installer-7.0U3n-21930608.x86_64" named esxi with 140GB of storage, 4GB of ram and 2 cores.
+2. [Add 48 GB of extra storage ](https://github.com/Euan-lc/AdminReseau/wiki/Add-Storage-Space)to the virtual machine you just created. 
+3. Install ESXi on the virtual machine. (Follow the instructions on screen and set root password as Esxi123+)
+4. Navigate to the displayed address in a browser.
+5. Add a 48 GB datastore to the machine. **_to be documented_**
+6. Create a new port group for the server and the client. **_to be documented_** 
+7. Create three CentOS virtual machine on the esxi platform using the disc file "CentOS-7-x86_64-Minimal-2009.iso". **_to be documented_**
+7. For each: launch the centos virtual machine on the esxi platform and install the operating system **_to be documented_**
+8. For each: connect to them and get ip address with the command "dhclient -v"
+9. 
+
+
