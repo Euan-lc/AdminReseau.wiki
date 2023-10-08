@@ -1,7 +1,7 @@
 # What
 How to create a virtual machine from a disk image file on VMware Workstation.
 # Why
-
+Virtual machines allow you to run separate operating systems on the same hardware.
 # How
 * Open VMware Workstation
 * Click on "Create a New Virtual Machine"
