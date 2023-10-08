@@ -1,5 +1,8 @@
-How to create a virtual machine from a disk image file on VMware Workstation
+# What
+How to create a virtual machine from a disk image file on VMware Workstation.
+# Why
 
+# How
 * Open VMware Workstation
 * Click on "Create a New Virtual Machine"
 * Make sure the "Installer disc image file (iso)" option is selected
