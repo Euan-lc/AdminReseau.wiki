@@ -6,7 +6,7 @@
 
 * [Create VM ‐ VMware Workstation](https://github.com/Euan-lc/AdminReseau/wiki/Create-VM-%E2%80%90-VMware-Workstation)
 * [Add Storage Space](https://github.com/Euan-lc/AdminReseau/wiki/Add-Storage-Space)
-* [Add Storage Datastore](https://github.com/Euan-lc/AdminReseau/wiki/Add-Storage-Datastore)
+* [Create a new datastore](https://github.com/Euan-lc/AdminReseau/wiki/Create-a-new-datastore)
 * [Create a new port group](https://github.com/Euan-lc/AdminReseau/wiki/Create-a-new-port-group)
 * [Add network adapter](https://github.com/Euan-lc/AdminReseau/wiki/Add-network-adapter)
 * [Set a static IP on CentOS 7](https://github.com/Euan-lc/AdminReseau/wiki/Set-a-static-IP-on-CentOS-7)
