@@ -11,7 +11,7 @@
 10. Allow http traffic on the server machine using "firewall-cmd --add-service=http --permanent" then "firewall-cmd --reload"
 11. Move the machines into their respective port groups. **_to be documented_**
 12. Create a third CentOS virtual machine using the same iso as step 7 which will act as a router and install the operating system.
-13. Add two more network adapters to the router machine, one in each port group.
+13. [Add two more network adapters](https://github.com/Euan-lc/AdminReseau/wiki/Add-network-adapter) to the router machine, one in each port group.
 14. Launch the router and connect to it.
 15. [Set a static IP](https://github.com/Euan-lc/AdminReseau/wiki/Set-a-static-IP-on-CentOS-7) on the network cards for the client and server port groups.
 16. Install and configure DHCP service for both port groups.
