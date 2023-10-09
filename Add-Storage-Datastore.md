@@ -16,12 +16,19 @@ If you do not add additional storage to the ESXi system database, when creating 
 
 # How
 
+### Create a new datastore
+
+* In the navigation menu, click "storage".
+* Click "New datastore"
+* Select "Create new VMFS datastore" then click "next"
+* Specify the name of datastore and select virtuel storage device then click "Next"
+* Click "Next" 
+* Click "Save"
+
+### Change capacity storage
 * Search in the search bar in the upper right corner for "datastore1"
 * Click “Increase Capacity”
-* Select the type of creation
-* Click "next"
-* Select device
-* Click "next"
-* Select partitioning options
-* Click "next"
+* Select the type of creation then click "next"
+* Select device then click "next"
+* Select partitioning options then click "next"
 * Click "finish"
