@@ -10,7 +10,7 @@ For a machine to always be accessible via the same IP address it needs to have t
 a. Click on Virtual machines in the navigation pane on the left.
 b. 
 </details>
-2. On the CentOS machine command line type `nmtui edit [NIC]`.
+2. On the CentOS machine command line type `nmtui`, select edit and then the appropriate NIC.
 3. Navigate to the IPv4 Configuration dropdown, hit enter and set it to Manual.
 4. Type in the IP address you want to give it as well as the default gateway and a dns server.
 <details>
@@ -20,5 +20,5 @@ b.
 
 </details>
 
-5. Navigate down to the "OK" option at the bottom and hit enter.
+5. Click on the escape key twice so as to be back to the first menu and select activate and then hit enter on both NICs.
 6. Back in the CLI enter `systemctl restart network.service`
