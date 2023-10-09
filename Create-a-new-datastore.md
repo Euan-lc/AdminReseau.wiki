@@ -1,5 +1,6 @@
 # What
 
+Create a new datastore
 Add storage to the ESXi system database
 
 # Why
