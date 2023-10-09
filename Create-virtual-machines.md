@@ -1,5 +1,5 @@
 # What
-Create two CentOS virtual machines (a client and a server) on the esxi platform using the disc file "CentOS-7-x86_64-Minimal-2009.iso" and install the operating system
+Create CentOS virtual machines (a client and a server) on the esxi platform using the disc file "CentOS-7-x86_64-Minimal-2009.iso" and install the operating system
 
 # Why
 To create new virtual machines in Esxi (a server and a client)
