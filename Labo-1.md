@@ -9,7 +9,7 @@
 8. For each: connect to them and get temporary IP address with the command `dhclient -v`.
 9. Update using yum update and then install the necessary packages on each machine (lynx browser on the client and httpd on the server).
 10. Allow http traffic on the server machine using `firewall-cmd --add-service=http --permanent` then `firewall-cmd --reload`
-11. Move the machines into their respective port groups. **_to be documented_**
+11. Move the machines into their respective port groups.   
 12. Create a third CentOS virtual machine using the same iso as step 7 which will act as a router and install the operating system.
 13. [Add two more network adapters](https://github.com/Euan-lc/AdminReseau/wiki/Add-network-adapter) to the router machine, one in each port group.
 14. Launch the router and connect to it.
