@@ -8,6 +8,7 @@ If you do not add additional storage to the ESXi system database, when creating 
 "The specified disk size is greater than the quantity available in the database"
 <details>
 <summary>Illustration</summary>
+
 ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/50329d86-3788-41b6-a129-cf30bd7cad3b)
 </details>
 
