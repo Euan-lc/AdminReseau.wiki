@@ -3,7 +3,7 @@
 3. Install ESXi on the virtual machine. (Follow the instructions on screen and set root password as Esxi123+)
 4. Navigate to the displayed address in a browser.
 5. [Add a 48 GB datastore](https://github.com/Euan-lc/AdminReseau/wiki/Add-Storage-Space-Datastore) to the machine. 
-6. [Create a new port group for the server and the client.](https://github.com/Euan-lc/AdminReseau/wiki/Create-a-new-port-group-for-the-server-and-the-client). **_to be documented_** 
+6. [Create a new port group for the server and the client.](https://github.com/Euan-lc/AdminReseau/wiki/Create-a-new-port-group-for-the-server-and-the-client) **_to be documented_** 
 7. Create two CentOS virtual machines (a client and a server) on the esxi platform using the disc file "CentOS-7-x86_64-Minimal-2009.iso" and install the operating system. **_to be documented_**
 7. For each: launch the centos virtual machine on the esxi platform and install the operating system **_to be documented_**
 8. For each: connect to them and get ip address with the command "dhclient -v"
