@@ -12,6 +12,6 @@
 * [Set a static IP on CentOS 7](https://github.com/Euan-lc/AdminReseau/wiki/Set-a-static-IP-on-CentOS-7)
 * [Configure DHCP](https://github.com/Euan-lc/AdminReseau/wiki/Configure-DHCP)
 * [Move the machines to their respective port groups](https://github.com/Euan-lc/AdminReseau/wiki/Move-the-machines-to-their-respective-port-groups)
-* [Create a client and a server](https://github.com/Euan-lc/AdminReseau/wiki/Create-a-client-and-a-server)
+* [Create virtual machines](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines)
 
 </details>
