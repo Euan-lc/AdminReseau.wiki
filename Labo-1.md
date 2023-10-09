@@ -14,7 +14,7 @@
 13. [Add two more network adapters](https://github.com/Euan-lc/AdminReseau/wiki/Add-network-adapter) to the router machine, one in each port group.
 14. Launch the router and connect to it.
 15. [Set a static IP](https://github.com/Euan-lc/AdminReseau/wiki/Set-a-static-IP-on-CentOS-7) on the network cards for the client and server port groups.
-16. Install and configure DHCP service for both port groups.
+16. Install and [configure DHCP](https://github.com/Euan-lc/AdminReseau/wiki/Configure-DHCP) service for both port groups.
 17. Allow DHCP traffic with "firewall-cmd --add-service-dhcp --permanent" "firewall-cmd --reload"
 18. Start DHCP service then request new ips on the two other machines.
 19. Start httpd.
