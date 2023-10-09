@@ -5,16 +5,16 @@
 5. [Add a 48 GB datastore](https://github.com/Euan-lc/AdminReseau/wiki/Add-Storage-Datastore) to the machine. 
 6. [Create a new port group](https://github.com/Euan-lc/AdminReseau/wiki/Create-a-new-port-group)  for the server and the client.
 7. Create two CentOS virtual machines (a client and a server) on the esxi platform using the disc file "CentOS-7-x86_64-Minimal-2009.iso" and install the operating system. **_to be documented_**
-7. For each: launch the centos virtual machine on the esxi platform and install the operating system **_to be documented_**
-8. For each: connect to them and get ip address with the command "dhclient -v"
+7. For each: launch the centos virtual machine on the esxi platform and install the operating system (follow instructions on screen).
+8. For each: connect to them and get temporary IP address with the command `dhclient -v`.
 9. Update using yum update and then install the necessary packages on each machine (lynx browser on the client and httpd on the server).
-10. Allow http traffic on the server machine using "firewall-cmd --add-service=http --permanent" then "firewall-cmd --reload"
+10. Allow http traffic on the server machine using `firewall-cmd --add-service=http --permanent` then `firewall-cmd --reload`
 11. Move the machines into their respective port groups. **_to be documented_**
 12. Create a third CentOS virtual machine using the same iso as step 7 which will act as a router and install the operating system.
 13. [Add two more network adapters](https://github.com/Euan-lc/AdminReseau/wiki/Add-network-adapter) to the router machine, one in each port group.
 14. Launch the router and connect to it.
 15. [Set a static IP](https://github.com/Euan-lc/AdminReseau/wiki/Set-a-static-IP-on-CentOS-7) on the network cards for the client and server port groups.
 16. Install and [configure DHCP](https://github.com/Euan-lc/AdminReseau/wiki/Configure-DHCP) service for both port groups.
-17. Allow DHCP traffic with "firewall-cmd --add-service-dhcp --permanent" "firewall-cmd --reload"
+17. Allow DHCP traffic with `firewall-cmd --add-service-dhcp --permanent` then `firewall-cmd --reload`
 18. Start DHCP service then request new ips on the two other machines.
 19. Start httpd.
