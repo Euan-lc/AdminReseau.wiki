@@ -2,7 +2,7 @@
 
 [Labo 1](https://github.com/Euan-lc/AdminReseau/wiki/Labo-1)
 <details>
-<summary>Appendix:</summary>
+<summary>Labo 1 annexes:</summary>
 
 * [Create VM ‐ VMware Workstation](https://github.com/Euan-lc/AdminReseau/wiki/Create-VM-%E2%80%90-VMware-Workstation)
 * [Add Storage Space](https://github.com/Euan-lc/AdminReseau/wiki/Add-Storage-Space)
