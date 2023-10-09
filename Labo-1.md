@@ -4,9 +4,17 @@
 4. Navigate to the displayed address in a browser.
 5. Add a 48 GB datastore to the machine. **_to be documented_**
 6. Create a new port group for the server and the client. **_to be documented_** 
-7. Create three CentOS virtual machine on the esxi platform using the disc file "CentOS-7-x86_64-Minimal-2009.iso". **_to be documented_**
+7. Create two CentOS virtual machines (a client and a server) on the esxi platform using the disc file "CentOS-7-x86_64-Minimal-2009.iso" and install the operating system. **_to be documented_**
 7. For each: launch the centos virtual machine on the esxi platform and install the operating system **_to be documented_**
 8. For each: connect to them and get ip address with the command "dhclient -v"
-9. 
-
-
+9. Update using yum update and then install the necessary packages on each machine (lynx browser on the client and httpd on the server).
+10. Allow http traffic on the server machine using "firewall-cmd --add-service=http --permanent" then "firewall-cmd --reload"
+11. Move the machines into their respective port groups. **_to be documented_**
+12. Create a third CentOS virtual machine using the same iso as step 7 which will act as a router and install the operating system.
+13. Add two more network adapters to the router machine, one in each port group.
+14. Launch the router and connect to it.
+15. Give the network adapters in the client and server port groups static ips using nmtui.
+16. Install and configure DHCP service for both port groups.
+17. Allow DHCP traffic with "firewall-cmd --add-service-dhcp --permanent" "firewall-cmd --reload"
+18. Start DHCP service then request new ips on the two other machines.
+19. Start httpd.
