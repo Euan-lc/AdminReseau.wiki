@@ -10,5 +10,6 @@
 * [Add network adapter](https://github.com/Euan-lc/AdminReseau/wiki/Add-network-adapter)
 * [Set a static IP on CentOS 7](https://github.com/Euan-lc/AdminReseau/wiki/Set-a-static-IP-on-CentOS-7)
 * [Configure DHCP](https://github.com/Euan-lc/AdminReseau/wiki/Configure-DHCP)
+* [Move the machines to their respective port groups](https://github.com/Euan-lc/AdminReseau/wiki/Move-the-machines-to-their-respective-port-groups)
 
 </details>
