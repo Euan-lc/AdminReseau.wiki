@@ -1,3 +1,10 @@
 [Homepage](https://github.com/Euan-lc/AdminReseau/wiki)
 
 [Labo 1](https://github.com/Euan-lc/AdminReseau/wiki/Labo-1)
+
+Appendix:
+
+* [Create VM ‐ VMware Workstation](https://github.com/Euan-lc/AdminReseau/wiki/Create-VM-%E2%80%90-VMware-Workstation)
+* [Add Storage Space](https://github.com/Euan-lc/AdminReseau/wiki/Add-Storage-Space)
+* [Set a static IP on CentOS 7](https://github.com/Euan-lc/AdminReseau/wiki/Set-a-static-IP-on-CentOS-7)
+* [Add network adapter](https://github.com/Euan-lc/AdminReseau/wiki/Add-network-adapter)
