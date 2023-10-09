@@ -1,6 +1,13 @@
 # What
 
+Add storage to the ESXi system database
+
 # Why
+
+If you do not add additional storage to the ESXi system database, when creating a new virtual machine (Client) you will get an error message which will tell you:
+"The specified disk size is greater than the quantity available in the database"
+
+![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/50329d86-3788-41b6-a129-cf30bd7cad3b)
 
 # How
 
