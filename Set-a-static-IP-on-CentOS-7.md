@@ -15,7 +15,9 @@ b.
 4. Type in the IP address you want to give it as well as the default gateway and a dns server.
 <details>
 <summary>Interface</summary>
+
 ![image](https://github.com/Euan-lc/AdminReseau/assets/116933854/e70e61f9-3f08-4e1c-8985-8b1fda6019d2)
+
 </details>
 5. Navigate down to the "OK" option at the bottom and hit enter.
 6. Back in the CLI enter `systemctl restart network.service`
