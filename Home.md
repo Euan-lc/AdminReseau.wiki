@@ -1,10 +1,10 @@
 Welcome to the AdminReseau wiki!
 
-## Group 
+### Group 
 
 3TL1-1
 
-## Contributors:
+### Contributors:
 
 * Bonheure Antoine
 * Cockburn Euan
