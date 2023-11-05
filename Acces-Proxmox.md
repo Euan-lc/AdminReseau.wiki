@@ -1,14 +1,12 @@
-
-
 # What
-Accéser à proxmox et le configurer
+Access and configure proxmox
 # Why
-Pour un usage plus facile dans le cas ou vous voulez rallumer.
+For easier use in case you want to turn it back on.
 # How
 
-1. Cliquer sur le lien [https://hyp-01.lssystem.be/](https://hyp-01.lssystem.be/)
-2. Entrer votre User name, votre mot de passe et❗Attention❗ pour le realm changer pour `labo`.
-3. Lors de votre première connexion à l’hyperviseur Proxmox, repérez dans l’interface une VM ESXi dont l’identifiant est 4[GG]1, avec [GG] l’identifiant de votre groupe. Ce dernier est disponible sur le tableur “nommage et adressage” disponible au format PDF sur Moodle. 
-4. Ensuite, connectez-vous sur la VM avec la console. Changez la configuration IP pour lui attribuer l’adresse statique de votre premier hyperviseur (ESX1 mgmt IP). La gateway sera le .254. 
-5. Vous pouvez à présent accéder à l’interface de gestion de l’ESXi depuis un navigateur, via cette adresse IP. Les credentials par défaut sont root / Test1234!. Modifiez-les immédiatement. 
-6. Ensuite démarrer la VM ESXi
+1. Click on the link [https://hyp-01.lssystem.be/](https://hyp-01.lssystem.be/)
+2. Enter your User name, password and❗Attention❗ for the realm change to `labo`.
+3. When you first connect to the Proxmox hypervisor, look for an ESXi VM in the interface whose identifier is 4[GG]1, with [GG] your group identifier. This can be found in the "Naming and addressing" spreadsheet available as a PDF file on Moodle. 
+4. Next, connect to the VM using the console. Change the IP configuration to the static address of your first hypervisor (ESX1 mgmt IP). The gateway will be .254. 
+5. You can now access the ESXi management interface from a browser, via this IP address. The default credentials are root / Test1234! Change them immediately. 
+6. Then start the ESXi VM
