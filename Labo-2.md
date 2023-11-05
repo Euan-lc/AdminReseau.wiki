@@ -13,7 +13,7 @@
    *Replace [hostname] with the name of your ESX.*
    </details>
 
-4. [Configure]() ESXi network
+4. [Configure](https://github.com/Euan-lc/AdminReseau/wiki/Configure-ESXi-network) ESXi network
 5. [Configure]() remote storage
 6. [Install Windows server]() on your ESXi
 7. Next steps
