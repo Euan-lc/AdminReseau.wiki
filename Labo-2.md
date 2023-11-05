@@ -18,8 +18,8 @@
 6. [Installer le serveur Windows]() sur votre ESXi
 7. Etapes suivantes
 8. Installer un poste Client windows 
-9. Installer un poste monitoring  Linux
-10. [Question]()
+9. Installer un poste monitoring Linux
+10. [Question](https://github.com/Euan-lc/AdminReseau/wiki/Questions)
 
 
 preuve c fait
