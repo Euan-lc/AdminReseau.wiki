@@ -15,3 +15,5 @@
 * [Create virtual machines](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines)
 
 </details>
+
+[Labo 2](https://github.com/Euan-lc/AdminReseau/wiki/Labo-2)
