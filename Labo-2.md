@@ -1,5 +1,5 @@
 1. [Access proxmox](https://github.com/Euan-lc/AdminReseau/wiki/Acces-Proxmox), start the virtual machine
-2. Access ESXi, noting the ip address which is noted on the console in proxmox.
+2. Access ESXi, take the ip on the proxmox console and enter your username and password. Change the password if security is weak (e.g. admin).
 3. Modify hostname and iqn
    <details>
    <summary>Instructions</summary>
