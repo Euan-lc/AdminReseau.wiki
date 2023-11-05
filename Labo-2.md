@@ -1,24 +1,24 @@
-1. Accéder à proxmox, start la macine virtuelle
-2. Accéder à ESXi, en notant l'adresse ip qui est noté sur la console dans proxmox.
-3. Modifier hostname et iqn
+1. Access proxmox, start the virtual machine
+2. Access ESXi, noting the ip address which is noted on the console in proxmox.
+3. Modify hostname and iqn
    <details>
-   <summary>Instruction</summary>
+   <summary>Instructions</summary>
 
-   1. Dans le GUI de votre ESX, rendez-vous dans Manage -> Service et démarrez le service TSH SSH.
-   2. Établissez une connexion SSH à votre hôte ESX.
-   3. Changez le nom d'hôte en utilisant la commande suivante : `esxcli system hostname set --host=[hostname]`
-   4. Changez le nom IQN de votre ESX en utilisant la commande suivante : `esxcli iscsi adapter set -A vmhba64 -n iqn.1998-01.com.vmware:[hostname]:1013172761:64`
-   5. Arrêtez le service TSH SSH.
+   1. In your ESX GUI, go to Manage -> Service and start the TSH SSH service.
+   2. Establish an SSH connection to your ESX host.
+   3. Change the hostname using the following command: `esxcli system hostname set --host=[hostname]`.
+   4. Change the IQN name of your ESX using the following command: `esxcli iscsi adapter set -A vmhba64 -n iqn.1998-01.com.vmware:[hostname]:1013172761:64`
+   5. Stop the TSH SSH service.
 
-   *Remplacez [hostname] par le nom de votre ESX.*
+   *Replace [hostname] with the name of your ESX.*
    </details>
 
-4. [Configurer]() le réeaux de l'ESXi
-5. [Configurer]()  le stockage distant
-6. [Installer le serveur Windows]() sur votre ESXi
-7. Etapes suivantes
-8. Installer un poste Client windows 
-9. Installer un poste monitoring Linux
+4. [Configure]() ESXi network
+5. [Configure]() remote storage
+6. [Install Windows server]() on your ESXi
+7. Next steps
+8. Install a Windows Client workstation 
+9. Install a Linux monitoring station
 10. [Question](https://github.com/Euan-lc/AdminReseau/wiki/Questions)
 
 
