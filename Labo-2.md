@@ -11,7 +11,14 @@
    5. Stop the TSH SSH service.
    </details>
 
-4. [Configure](https://github.com/Euan-lc/AdminReseau/wiki/Configure-ESXi-network) ESXi network
+4. Configure ESXi network
+   <details>
+   <summary>Configuartions </summary>
+
+   * In the ESXi network configuration, find the Port Group VMs. By default, its ID is Replace this ID with the VLAN ID assigned to you.
+   * Next, go to the "VMkernel NICs" tab (which correspond +/- to your ESX hypervisor's network interfaces). interfaces of your ESXi hypervisor). Configure the VMKernel attached to the SAN PortGroup with the IP address in the "ESX1 SAN IP" column.
+   </details>
+
 5. Configure remote storage
    <details>
    <summary>Configuartions </summary>
