@@ -1,22 +1,12 @@
 # What
-Create CentOS virtual machines (a client and a server) on the esxi platform using the disc file "CentOS-7-x86_64-Minimal-2009.iso" and install the operating system
-
-# Why
-To create new virtual machines in Esxi (a server and a client)
+Create a virtual machine (Client/Server)
 
 # How
 * Click "virtual machines" in the navigation tab
 * Click "create / register VM"
-* Select "Create a new virtual machine"
-* Click "next"
-* Specify the name, the guest os family and the version
-* Click "next"
-* Select "Data store" 
-* Click "next"
-* Select "CD / DVD Drive 1"
-* Click on "Datastore ISO file"
-* Browse "CD / DVD Media" 
-* Select the CentOS in "datastore1"
-* Click "next"
+* Select "Create a new virtual machine". Next
+* Specify the name, the guest os family and the version. Next
+* Select "Data store". Next 
+* Specify virtual machine settings. Next
 * Click "Finish"
  
