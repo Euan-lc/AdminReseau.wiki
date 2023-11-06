@@ -19,7 +19,7 @@
 
    ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/6bd6fc4e-ee0c-4efa-88e2-23e22e56bd9c)
 
-   * Next, go to the "VMkernel NICs" tab (which correspond +/- to your ESX hypervisor's network interfaces). interfaces of your ESXi hypervisor). Configure the VMKernel attached to the SAN PortGroup with the IP address in the "ESX1 SAN IP" column.
+   * Next, go to the "VMkernel NICs" tab (which correspond +/- to the interfaces of your ESXi hypervisor). Configure the VMKernel attached to the SAN PortGroup with the IP address in the "ESX1 SAN IP" column.
    
    ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/2b2a9ab5-ddc8-47f1-aaf6-2968d6b2f6fb)
 
@@ -55,7 +55,9 @@
    * Network adapter 1 -> Adapter type -> E1000
 
    </details>
-7. [Intall Windows server]()
+7. [Install Windows server]()
+8. [Configure the windows server]().
+9. [Promote the server as Domain Controller]()
 8. [Create](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines) a Windows Client workstation 
    <details>
    <summary>Specify the following parameters: </summary>
