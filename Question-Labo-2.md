@@ -28,13 +28,13 @@ GPOs can be used to simplify administration, apply security policies, deploy sof
 ### Bibliography
 [Microsoft 365 Groups Comparison]: https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/compare-groups?view=o365-worldwide (View date: 2023-11-06)
 
-[Security Groups vs Distribution Groups - Netwrix Blog]: https://blog.netwrix.com/2023/04/28/active-directory-security-groups-vs-distribution-groups/ (Date consulted: 2023-11-06)
+Security Groups vs Distribution Groups - Netwrix Blog: https://blog.netwrix.com/2023/04/28/active-directory-security-groups-vs-distribution-groups/ (Date consulted: 2023-11-06)
 
-[Understanding Active Directory Security Groups]: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-security-groups (Date consulted: 2023-11-06)
+Understanding Active Directory Security Groups: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-security-groups (Date consulted: 2023-11-06)
 
-[Understanding the scope of groups in Active Directory - Netwrix Blog]: https://blog.netwrix.com/2022/10/19/group-scope-in-active-directory/ (Date consulted: 2023-11-06)
+Understanding the scope of groups in Active Directory - Netwrix Blog: https://blog.netwrix.com/2022/10/19/group-scope-in-active-directory/ (Date consulted: 2023-11-06)
 
-[AD Group Types: Universal, Global, Domain Local]: https://blog.netwrix.com/2023/05/09/ad-group-types-universal-groups-global-groups-domain-local-groups/ (Date consulted: 2023-11-06)
+AD Group Types: Universal, Global, Domain Local: https://blog.netwrix.com/2023/05/09/ad-group-types-universal-groups-global-groups-domain-local-groups/ (Date consulted: 2023-11-06)
 
-[Understanding group types and scopes]: https://www.serverbrain.org/active-directory-infrastructure-2003/understanding-group-types-and-scopes.html (Date consulted: 2023-11-06)
+Understanding group types and scopes: https://www.serverbrain.org/active-directory-infrastructure-2003/understanding-group-types-and-scopes.html (Date consulted: 2023-11-06)
 
