@@ -25,11 +25,15 @@ GPOs can be used to simplify administration, apply security policies, deploy sof
    * Global Distribution Group: Can contain users and other groups from the same domain.
    * Universal Distribution Group: Can contain users and groups from any domain in the forest.
 
-### Bibliography
+### Bibliograph
 
 TechTarget - Organization Unit (OU) definition: https://www.techtarget.com/searchwindowsserver/definition/organizational-unit-OU (Date consulted: 2023-11-06)
 
 OU creation - Microsoft Learn: https://learn.microsoft.com/en-us/entra/identity/domain-services/create-ou (Date consulted: 2023-11-06)
+
+Netwrix Blog - Understanding GPOs : https://blog.netwrix.fr/2020/09/02/que-sont-la-strategie-de-groupe-et-les-objets-de-strategie-de-groupe-gpo/#:~:text=A%20object%20of%20strat%C3%A9gie%20of,user%20and%20a%20configuration%20computer. (Date consulted: 2023-11-06)
+
+IT Connect - What is a Group Policy (GPO): https://www.it-connect.fr/chapitres/quest-ce-quune-strategie-de-groupe-ou-gpo/ (Date consulted: 2023-11-06)
 
 Microsoft 365 Groups Comparison: https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/compare-groups?view=o365-worldwide (Date consulted: 2023-11-06)
 
