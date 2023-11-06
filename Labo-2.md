@@ -56,8 +56,17 @@
 
    </details>
 7. [Install Windows server]()
+   <details>
+   <summary>Instructions</summary>
+   </details>
 8. [Configure the windows server]().
+   <details>
+   <summary>Instructions</summary>
+   </details>
 9. [Promote the server as Domain Controller]()
+   <details>
+   <summary>Instructions</summary>
+   </details>
 8. [Create](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines) a Windows Client workstation 
    <details>
    <summary>Specify the following parameters: </summary>
