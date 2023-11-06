@@ -16,7 +16,13 @@
    <summary>Configuartions </summary>
 
    * In the ESXi network configuration, find the Port Group VMs. By default, its ID is Replace this ID with the VLAN ID assigned to you.
+
+   ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/6bd6fc4e-ee0c-4efa-88e2-23e22e56bd9c)
+
    * Next, go to the "VMkernel NICs" tab (which correspond +/- to your ESX hypervisor's network interfaces). interfaces of your ESXi hypervisor). Configure the VMKernel attached to the SAN PortGroup with the IP address in the "ESX1 SAN IP" column.
+   
+   ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/2b2a9ab5-ddc8-47f1-aaf6-2968d6b2f6fb)
+
    </details>
 
 5. Configure remote storage
@@ -24,16 +30,24 @@
    <summary>Configuartions </summary>
 
    * Go to the "Storage" menu on your ESXi, and to the "Adapters" tab. You'll an iSCSI adapter.
-   * Change "CHAP authentication" to CHAP. Your login is your password is superIscsiSecret.
+   
+   ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/b34fa9ce-2bec-4c58-9eb4-d9810fb3f4a7)
+
+   * Change "CHAP authentication" to CHAP. Your login is your group ID and the password is superIscsiSecret.
+
+   ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/25c679d1-9c61-408d-8a4e-034e02e1c65d)
+
    * Change the adapter's "dynamic discovery" so that it points to the IP address corresponding to TrueNAS. This is the IP .1 of your ESXi SAN IP subnet.
+   
+   ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/0e2a5e71-e754-4b1c-b9d4-e4076f68f074)
+
    </details>
 
 6. [Create](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines) a Windows Server on your ESXi
    <details>
    <summary>Specify the following parameters: </summary>
-   * OS -> Microsoft Windows 2000 Server   
-
    
+   * OS -> Microsoft Windows 2000 Server      
    * CPU -> 2 cores
    * RAM -> 2 GB RAM
    * Hard disk -> 50GB
@@ -45,8 +59,8 @@
 8. [Create](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines) a Windows Client workstation 
    <details>
    <summary>Specify the following parameters: </summary>
-   * OS -> Microsoft Windows Server 2022 (64 bits)   
 
+   * OS -> Microsoft Windows Server 2022 (64 bits)   
    * CPU -> 2 cores
    * RAM -> 4 GB RAM
    * Hard disk -> 50GB
@@ -57,8 +71,8 @@
 9. [Create](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines) a Linux monitoring station.
    <details>
    <summary>Specify the following parameters: </summary>
+   
    * OS -> Ubuntu Linux (64 bits)
-
    * CPU -> 2 cores
    * RAM -> 2GB RAM
    * Hard disk -> 50GB
