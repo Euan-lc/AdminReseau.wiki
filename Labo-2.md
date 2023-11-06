@@ -75,9 +75,7 @@
    * OS -> Ubuntu Linux (64 bits)
    * CPU -> 2 cores
    * RAM -> 2GB RAM
-   * Hard disk -> 50GB
-   * SCSI controller 0 -> LSI Logic SAS
-   * Network adapter 1 -> Adapter type -> E1000
+   * Hard disk -> 16GB
 
    </details>
 10. [Question](https://github.com/Euan-lc/AdminReseau/wiki/Question-Labo-2)
