@@ -15,7 +15,7 @@
    <details>
    <summary>Configuartions </summary>
 
-   * In the ESXi network configuration, find the Port Group VMs. By default, its ID is Replace this ID with the VLAN ID assigned to you.
+   * In the ESXi network configuration, find the Port Group "VMs". By default, its ID is Replace this ID with the VLAN ID assigned to you.
 
    ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/6bd6fc4e-ee0c-4efa-88e2-23e22e56bd9c)
 
