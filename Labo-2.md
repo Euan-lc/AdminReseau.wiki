@@ -13,6 +13,14 @@
 
 4. [Configure](https://github.com/Euan-lc/AdminReseau/wiki/Configure-ESXi-network) ESXi network
 5. [Configure]() remote storage
+   <details>
+   <summary>Specify the following parameters: </summary>
+
+   * Go to the "Storage" menu on your ESXi, and to the "Adapters" tab. You'll an iSCSI adapter.
+   * Change "CHAP authentication" to CHAP. Your login is your password is superIscsiSecret.
+   * Change the adapter's "dynamic discovery" so that it points to the IP address corresponding to TrueNAS. This is the IP .1 of your ESXi SAN IP subnet.
+   </details>
+
 6. [Create](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines) a Windows Server on your ESXi
    <details>
    <summary>Specify the following parameters: </summary>
