@@ -16,9 +16,11 @@
 6. [Create](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines) a Windows Server on your ESXi
    <details>
    <summary>Specify the following parameters: </summary>
+   * OS -> Microsoft Windows 2000 Server   
+
    
    * CPU -> 2 cores
-   * RAM -> 2GB RAM
+   * RAM -> 2 GB RAM
    * Hard disk -> 50GB
    * SCSI controller 0 -> LSI Logic SAS
    * Network adapter 1 -> Adapter type -> E1000
@@ -26,7 +28,29 @@
    </details>
 7. [Intall Windows server]()
 8. [Create](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines) a Windows Client workstation 
-9. [Create](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines) a Linux monitoring station
+   <details>
+   <summary>Specify the following parameters: </summary>
+   * OS -> Microsoft Windows Server 2022 (64 bits)   
+
+   * CPU -> 2 cores
+   * RAM -> 4 GB RAM
+   * Hard disk -> 50GB
+   * SCSI controller 0 -> LSI Logic SAS
+   * Network adapter 1 -> Adapter type -> E1000
+
+   </details>
+9. [Create](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines) a Linux monitoring station.
+   <details>
+   <summary>Specify the following parameters: </summary>
+   * OS -> Ubuntu Linux (64 bits)
+
+   * CPU -> 2 cores
+   * RAM -> 2GB RAM
+   * Hard disk -> 50GB
+   * SCSI controller 0 -> LSI Logic SAS
+   * Network adapter 1 -> Adapter type -> E1000
+
+   </details>
 10. [Question](https://github.com/Euan-lc/AdminReseau/wiki/Questions)
 
 
