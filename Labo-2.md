@@ -13,7 +13,7 @@
 
 4. [Configure](https://github.com/Euan-lc/AdminReseau/wiki/Configure-ESXi-network) ESXi network
 5. [Configure]() remote storage
-6. [Create Windows server](https://github.com/Euan-lc/AdminReseau/wiki/Create-Windows-Server) on your ESXi
+6. [Create Windows server](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines) on your ESXi
    <details>
    <summary>Specify the following parameters: </summary>
    
