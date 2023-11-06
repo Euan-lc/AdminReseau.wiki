@@ -19,7 +19,7 @@
 
    ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/6bd6fc4e-ee0c-4efa-88e2-23e22e56bd9c)
 
-   * Next, go to the "VMkernel NICs" tab (which correspond +/- to the interfaces of your ESXi hypervisor). Configure the VMKernel attached to the SAN PortGroup with the IP address in the "ESX1 SAN IP" column.
+   * Next, go to the "VMkernel NICs" tab (which correspond +/- to the network interfaces of your ESX hypervisor).Configure the VMKernel attached to the PortGroup SAN with the IP address in the "ESX1 SAN IP" column.
    
    ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/2b2a9ab5-ddc8-47f1-aaf6-2968d6b2f6fb)
 
