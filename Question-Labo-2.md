@@ -24,3 +24,16 @@ GPOs can be used to simplify administration, apply security policies, deploy sof
  * Possible scopes :
    * Global Distribution Group: Can contain users and other groups from the same domain.
    * Universal Distribution Group: Can contain users and groups from any domain in the forest.
+
+### Bibliography
+[Comparaison des groupes Microsoft 365] : https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/compare-groups?view=o365-worldwide (Date de consultation : 2023-11-06)
+
+[Security Groups vs Distribution Groups - Netwrix Blog] : https://blog.netwrix.com/2023/04/28/active-directory-security-groups-vs-distribution-groups/ (Date de consultation : 2023-11-06)
+
+[Comprendre les groupes de sécurité Active Directory] : https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-security-groups (Date de consultation : 2023-11-06)
+
+[Compréhension de la portée des groupes dans Active Directory - Netwrix Blog] : https://blog.netwrix.com/2022/10/19/group-scope-in-active-directory/ (Date de consultation : 2023-11-06)
+
+[Types de groupes AD : Universal, Global, Domain Local] : https://blog.netwrix.com/2023/05/09/ad-group-types-universal-groups-global-groups-domain-local-groups/ (Date de consultation : 2023-11-06)
+
+[Compréhension des types et des portées de groupe] : https://www.serverbrain.org/active-directory-infrastructure-2003/understanding-group-types-and-scopes.html (Date de consultation : 2023-11-06)
