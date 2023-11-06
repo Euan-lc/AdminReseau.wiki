@@ -13,7 +13,7 @@
 
 4. [Configure](https://github.com/Euan-lc/AdminReseau/wiki/Configure-ESXi-network) ESXi network
 5. [Configure]() remote storage
-6. [Create Windows server](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines) on your ESXi
+6. [Create](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines) a Windows Server on your ESXi
    <details>
    <summary>Specify the following parameters: </summary>
    
@@ -25,8 +25,8 @@
 
    </details>
 7. [Intall Windows server]()
-8. Install a Windows Client workstation 
-9. Install a Linux monitoring station
+8. [Create](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines) a Windows Client workstation 
+9. [Create](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines) a Linux monitoring station
 10. [Question](https://github.com/Euan-lc/AdminReseau/wiki/Questions)
 
 
