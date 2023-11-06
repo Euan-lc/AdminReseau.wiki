@@ -91,7 +91,24 @@
 9. [Promote the server as Domain Controller]()
    <details>
    <summary>Instructions</summary>
+
+   * Once the ADDS role is installed in the server, you will see a notification flag next to the Manage menu. Select "Promote this server into a domain controller".
+
+   #### Deployment Configuration :
+   * Select "Add a new forest" and choose any name for the "root domain name" ending with '.lab'.
+
+   #### Domain Controller Options : 
+   * Check "Domain Name Systemem (DNS) server" and "Global Catalog (GC)" in the 'Specify domain controller capabilities' then at the bottom insert your password.
+   - DNS Option : Uncheck "Create DNS delegation" if it wasn't.
+
+   #### Additional Options : 
+   * Insert any NetBIOS domain name.
+
+   #### Prerequisites Check : 
+   * The domain controller is now ready to be set up, click on "Next" until you can click on "Install". Your system will be rebooted automatically for the changes to take effect.
+
    </details>
+
 8. [Create](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines) a Windows Client workstation 
    <details>
    <summary>Specify the following parameters: </summary>
