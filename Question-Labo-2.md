@@ -26,7 +26,7 @@ GPOs can be used to simplify administration, apply security policies, deploy sof
    * Universal Distribution Group: Can contain users and groups from any domain in the forest.
 
 ### Bibliography
-[Microsoft 365 Groups Comparison]: https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/compare-groups?view=o365-worldwide (View date: 2023-11-06)
+Microsoft 365 Groups Comparison: https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/compare-groups?view=o365-worldwide (View date: 2023-11-06)
 
 Security Groups vs Distribution Groups - Netwrix Blog: https://blog.netwrix.com/2023/04/28/active-directory-security-groups-vs-distribution-groups/ (Date consulted: 2023-11-06)
 
