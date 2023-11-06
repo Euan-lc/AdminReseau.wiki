@@ -14,7 +14,7 @@
 4. [Configure](https://github.com/Euan-lc/AdminReseau/wiki/Configure-ESXi-network) ESXi network
 5. [Configure]() remote storage
    <details>
-   <summary>Specify the following parameters: </summary>
+   <summary>Configuartions </summary>
 
    * Go to the "Storage" menu on your ESXi, and to the "Adapters" tab. You'll an iSCSI adapter.
    * Change "CHAP authentication" to CHAP. Your login is your password is superIscsiSecret.
