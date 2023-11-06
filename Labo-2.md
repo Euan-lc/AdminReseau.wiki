@@ -80,7 +80,7 @@
    * Network adapter 1 -> Adapter type -> E1000
 
    </details>
-10. [Question](https://github.com/Euan-lc/AdminReseau/wiki/Questions)
+10. [Question](https://github.com/Euan-lc/AdminReseau/wiki/Question-Labo-2)
 
 
 preuve c fait
