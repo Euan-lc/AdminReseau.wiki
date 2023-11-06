@@ -58,10 +58,35 @@
 7. [Install Windows server]()
    <details>
    <summary>Instructions</summary>
+
+   * Click on the now created Windows Server in "Machines Virtuelles".
+   * Power the VM by clicking "Mettre sous tension"
+   * After a while "Boot Managers" will appear. Select "EFI VMware Virtual SATA CDROM DRIVE" and press enter.
+   * When you see the "windows server operating system setup" select "Windows Server 2022 Standard Evaluation (Desktop Experience).
+   * When choosing the instalation type, select "Custom" to keep the parameters entered earlier and install it on the chosen disk.   
+
    </details>
 8. [Configure the windows server]().
    <details>
    <summary>Instructions</summary>
+   
+   ### Install VMware Tools :      
+   * Click on your newly installed VM. Click on "Actions" then "SE invité" and finally "Installer VMware Tools".
+   * When you go to your file explorer a new disk has been created. Select the disk and click on a file called "setup64.exe". Keep the defaults installation options.     
+   
+   ### Change the server's name :      
+   * Go to "server manager" and click on "Change" then give it the desired name.
+
+   ### Configure the right time zone :   
+   * In "Server Manager" select "Local Server" on the left and in properties change "Time zone" by clicking on the text to it's right.
+
+   ### Give the server a Static IP :   
+   * In "Server Manager" select "Local Server" on the left and in properties click the text on the right of "Ethernet" then on "Properties" and finally on "Internet Protocol Version 4 (TCP/IPv4)" to enter the desired IP.
+   
+   ### Configure the roles and feature :   
+   * In "Server Manager" select "All Servers", right click on your server and click on "Add Roles and Features". Don't change the default parameters and click "Accept"
+   * 
+
    </details>
 9. [Promote the server as Domain Controller]()
    <details>
