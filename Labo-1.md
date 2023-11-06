@@ -5,6 +5,11 @@
 5. [Add a 48 GB datastore](https://github.com/Euan-lc/AdminReseau/wiki/Create-a-new-datastore) to the machine. 
 6. [Create a new port group](https://github.com/Euan-lc/AdminReseau/wiki/Create-a-new-port-group)  for the server and the client.
 7. [Create two CentOS virtual machines](https://github.com/Euan-lc/AdminReseau/wiki/Create-virtual-machines) (a client and a server) on the esxi platform using the disc file "CentOS-7-x86_64-Minimal-2009.iso" and install the operating system. 
+   <details> <summary> Spécify settings:</summary>
+   
+   * Lecteur de CD/DVD 1 -> Fichier ISO Banque de données
+   * Datastore ISO file -> CD / DVD Media -> Select the CentOS in "datastore1"
+   </details>
 7. For each: launch the centos virtual machine on the esxi platform and install the operating system (follow instructions on screen).
 8. For each: connect to them and get temporary IP address with the command `dhclient -v`.
 9. Update using yum update and then install the necessary packages on each machine (lynx browser on the client and httpd on the server).
