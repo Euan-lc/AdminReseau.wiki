@@ -1,5 +1,5 @@
 1. [Access proxmox](https://github.com/Euan-lc/AdminReseau/wiki/Acces-Proxmox), start the virtual machine
-2. Access ESXi: the ip should be 172.31.230.30 if not you can find it on the proxmox interface and enter your username and password. The root user's password is 69Blaz342o.
+2. Access ESXi: type the ip in a web browser, it should be 172.31.230.30 if not you can find it on the proxmox interface, and enter your username and password. The root user's password is 69Blaz342o.
 3. Modify hostname and iqn
    <details>
    <summary>Instructions</summary>
@@ -13,8 +13,8 @@
 
 4. [Configure](https://github.com/Euan-lc/AdminReseau/wiki/Configure-ESXi-network) ESXi network
 5. [Configure]() remote storage
-6. [Install Windows server](https://github.com/Euan-lc/AdminReseau/wiki/Install-Windows-Server) on your ESXi
-7. [Configure Windows Server]()
+6. [Install Windows server]() on your ESXi
+7. Next steps
 8. Install a Windows Client workstation 
 9. Install a Linux monitoring station
 10. [Question](https://github.com/Euan-lc/AdminReseau/wiki/Questions)
