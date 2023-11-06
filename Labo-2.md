@@ -12,7 +12,7 @@
    </details>
 
 4. [Configure](https://github.com/Euan-lc/AdminReseau/wiki/Configure-ESXi-network) ESXi network
-5. [Configure]() remote storage
+5. Configure remote storage
    <details>
    <summary>Configuartions </summary>
 
