@@ -84,8 +84,8 @@
    * In "Server Manager" select "Local Server" on the left and in properties click the text on the right of "Ethernet" then on "Properties" and finally on "Internet Protocol Version 4 (TCP/IPv4)" to enter the desired IP.
    
    ### Configure the roles and feature :   
-   * In "Server Manager" select "All Servers", right click on your server and click on "Add Roles and Features". Don't change the default parameters and click "Accept"
-   * 
+   * In "Server Manager" select "All Servers", right click on your server and click on "Add Roles and Features". Don't change the default parameters and click accept. When you reach "Server Roles" you'll need to check 3 Roles. First Check "Active Directory Domain Services" then "DHCP Server" then "DNS Server" and finish by clicking "Add Features" to register those choices.
+   * Skip the next steps until you reach "Confirmation". Check the "Restart the destination server automatically if required" and finally press "Install".   
 
    </details>
 9. [Promote the server as Domain Controller]()
