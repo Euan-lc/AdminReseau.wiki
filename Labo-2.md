@@ -13,7 +13,7 @@
 
 4. Configure ESXi network
    <details>
-   <summary>Configuartions </summary>
+   <summary>Configurations </summary>
 
    * In the ESXi network configuration, find the Port Group "VMs". By default, its ID is 250. Replace this ID with the VLAN ID assigned to you (230).
 
@@ -27,7 +27,7 @@
 
 5. Configure remote storage
    <details>
-   <summary>Configuartions </summary>
+   <summary>Configurations </summary>
 
    * Go to the "Storage" menu on your ESXi, and to the "Adapters" tab. You'll an iSCSI adapter.
    
@@ -68,7 +68,7 @@
    </details>
 8. [Configure the windows server]().
    <details>
-   <summary>Instructions</summary>
+   <summary>Configurations</summary>
    
    ### Install VMware Tools :      
    * Click on your newly installed VM. Click on "Actions" then "SE invité" and finally "Installer VMware Tools".
