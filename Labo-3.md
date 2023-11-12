@@ -14,7 +14,7 @@
    * groupes
    * ordinateurs
 
-3. [Créer]() un utilisateur. Avec votre nom et prénom.
+3. [Create](https://github.com/Euan-lc/AdminReseau/wiki/Create-a-new-user-in-a-Windows-server) a new user with your first and last name.
 
 4. [Créer]() un groupe qui s'appellera "étudiants"
 
