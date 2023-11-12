@@ -1,6 +1,27 @@
 ## 1. Gestion de l’AD avec la console ADUC
 
-1. 
+1. Accéder au gestionnaire d'object de votre Active Directory
+
+   <details>
+   Aller dans le Menu Tools qui est dans la barre navigatrice dans le coin supérieur droit. Puis dans ce menu. Cliquer sur “Active Directory Users and Computer”.
+
+   ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/7f338ddf-e976-4d6a-9b1e-8f0d4f0795f5)
+   </details>
+
+2. [Créer]() 3 Organizational Units 
+
+   * utilisateurs
+   * groupes
+   * ordinateurs
+
+3. [Créer]() un utilisateur. Avec votre nom et prénom.
+
+4. [Créer]() un groupe qui s'appellera "étudiants"
+
+5. [Ajouter]() l'utilisateur au groupe.
+
+
+
 
 ## 2. Gestion de domaine
 
