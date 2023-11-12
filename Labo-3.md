@@ -1,9 +1,9 @@
-## 1. Gestion de l’AD avec la console ADUC
+## 1. AD management using the ADUC console
 
-1. Accéder au gestionnaire d'object de votre Active Directory
+1. Access your Active Directory object manager
 
    <details>
-   Aller dans le Menu Tools qui est dans la barre navigatrice dans le coin supérieur droit. Puis dans ce menu. Cliquer sur “Active Directory Users and Computer”.
+   Go to the Tools menu in the top right-hand corner of the navigation bar. Then in this menu. Click on "Active Directory Users and Computer".
 
    ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/7f338ddf-e976-4d6a-9b1e-8f0d4f0795f5)
    </details>
@@ -16,9 +16,9 @@
 
 3. [Create](https://github.com/Euan-lc/AdminReseau/wiki/Create-a-new-user-in-a-Windows-server) a new user with your first and last name.
 
-4. [Créer]() un groupe qui s'appellera "étudiants"
+4. [Create](https://github.com/Euan-lc/AdminReseau/wiki/Create-a-new-group-in-a-Windows-server) a group called "étudiants.
 
-5. [Ajouter]() l'utilisateur au groupe.
+5. [Add]() the user to the group.
 
 
 
