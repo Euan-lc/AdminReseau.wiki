@@ -18,10 +18,14 @@
 
 4. [Create](https://github.com/Euan-lc/AdminReseau/wiki/Create-a-new-group-in-a-Windows-server) a group called "étudiants.
 
-5. [Add]() the user to the group.
+5. Add the user to the group.
 
-
-
+   <details>
+   1. Go to user properties.
+   2. Select the "Member of" tab.
+   3. Click "Add"
+   4. Select "étudiants" group
+   </details>
 
 ## 2. Gestion de domaine
 
@@ -29,7 +33,7 @@
 
 ## 3. Scripting
 
-1. [Sur base d’un CSV dont vous définissez et documentez la structure, créer automatiquement des comptes utilisateurs Active Directory](https://github.com/Euan-lc/AdminReseau/wiki/Script-NewADUsers.ps1)
-2. [Sur base d’un CSV dont vous définissez et documentez la structure, désactiver automatiquement des comptes utilisateurs AD.]()
-3. [Débloquer facilement le compte d’un utilisateur ayant dépassé le nombre de tentatives de login erroné.]()
-4. [Sur base d’un CSV dont vous définissez et documentez la structure, modifier automatiquement des informations sur des comptes utilisateur]()
+1. [Based on a CSV whose structure you define and document, automatically create Active Directory user accounts](https://github.com/Euan-lc/AdminReseau/wiki/Script-NewADUsers.ps1)
+2. [Based on a CSV whose structure you define and document, automatically disable AD user accounts]()
+3. [Easily unlock the account of a user who has exceeded the number of incorrect login attempts]()
+4. [On the basis of a CSV whose structure you define and document, automatically modify user account information]()
