@@ -60,11 +60,11 @@
 
 </details>
 
-3. Set the task to run whether the user is logged on or not and make sure the account used has administrative access.
+3. Set the task to run whether the user is logged on or not, with the highest privileges and make sure the account used has administrative access.
 
 <details>
 
-![image](https://github.com/Euan-lc/AdminReseau/assets/116933854/711f796d-4ff9-4f36-a127-a6a1d709de7c)
+![image](https://github.com/Euan-lc/AdminReseau/assets/116933854/cc97abc7-5e30-47b5-9262-d1cd15f429b6)
 
 </details>
 
