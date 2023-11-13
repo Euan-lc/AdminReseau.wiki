@@ -36,7 +36,8 @@
 
    </details>
 
-6. Configure the AD server as your DNS server.
+6. Configure the AD server as your DNS server. You should then be able to find it in the server's ADUC console. Move it to the "computers" OU.
+
    <details>
 
    1. Configure the AD server as a DNS server in the Windows client. Go to the "Network and Internet" status settings.
