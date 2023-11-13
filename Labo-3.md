@@ -48,3 +48,36 @@
 2. [Based on a CSV whose structure you define and document, automatically disable AD user accounts](https://github.com/Euan-lc/AdminReseau/wiki/Script-DisableADUsers.ps1)
 3. [Easily unlock the account of a user who has exceeded the number of incorrect login attempts]()
 4. [On the basis of a CSV whose structure you define and document, automatically modify user account information]()
+
+## 4. Automatisation
+
+1. Open "Task scheduler" from the start menu.
+2. Click on "Create task..." in the right most pane.
+
+<details>
+
+![image](https://github.com/Euan-lc/AdminReseau/assets/116933854/89aaa0d2-9d98-4227-bf73-4dd838191f56)
+
+</details>
+
+3. Set the task to run whether the user is logged on or not and make sure the account used has administrative access.
+
+<details>
+
+![image](https://github.com/Euan-lc/AdminReseau/assets/116933854/711f796d-4ff9-4f36-a127-a6a1d709de7c)
+
+</details>
+
+4. Set the trigger.
+
+<details>
+
+4.a. Go to the "Triggers" tab and click on "New..." in the bottom left.
+
+4.b. Set the task to begin on startup and repeat every hour indefinetely.
+
+![image](https://github.com/Euan-lc/AdminReseau/assets/116933854/30186cda-4051-4028-a9b1-efff81c92b5c)
+
+</details>
+
+5.
