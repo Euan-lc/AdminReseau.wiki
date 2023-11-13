@@ -80,4 +80,6 @@
 
 </details>
 
-5.
+5. Add an action
+
+![image](https://github.com/Euan-lc/AdminReseau/assets/116933854/9ccc7ada-d526-4ab1-945b-e2afe4373f27)
