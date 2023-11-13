@@ -105,10 +105,17 @@
 <details>
 
 5.a. Go to the "Actions" tab and click on "New...".
+
 5.b. Set the action to "start a program"
+
 5.c. Set the "Program/Script" to `C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe` (this tells the task to run powershell)
-5.d. Set "Add arguments" to the path to the script and it's arguments. In our case that would be `C:\Scripts\NewADUsers.ps1 -path C:\Scripts\NewUsers.csv -exportFolder C:\Scripts\`
+
+5.d. Set "Add arguments" to the path to the script and it's arguments. In our case that would be `C:\Scripts\NewADUsers.ps1 -path 
+C:\Scripts\NewUsers.csv -exportFolder C:\Scripts\`
+
 5.e. Set "Start in" to `C:\Scripts`
+
+5.f Click "OK" twice and enter the credentials for the account you specified in step 3 then validate.
 
 ![image](https://github.com/Euan-lc/AdminReseau/assets/116933854/9ccc7ada-d526-4ab1-945b-e2afe4373f27)
 
