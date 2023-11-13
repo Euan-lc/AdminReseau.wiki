@@ -1,11 +1,11 @@
 1. [Access proxmox](https://github.com/Euan-lc/AdminReseau/wiki/Acces-Proxmox), start the virtual machine
-2. Access ESXi: type the ip in a web browser, it should be 172.31.230.30 if not you can find it on the proxmox interface, and enter your username and password. The root user's password is 69Blaz342o.
+2. Access ESXi: type the ip in a web browser, it should be 172.31.203.30 if not you can find it on the proxmox interface, and enter your username and password. The root user's password is 69Blaz342o.
 3. Modify hostname and iqn
    <details>
    <summary>Instructions</summary>
 
    1. In your ESX GUI, go to Manage -> Service and start the TSH SSH service.
-   2. Establish an SSH connection to your ESX host. (in a cmd interface type ssh [user]@172.31.230.30
+   2. Establish an SSH connection to your ESX host. (in a cmd interface type ssh [user]@172.31.203.30
    3. Change the hostname using the following command: `esxcli system hostname set --host=esx301`.
    4. Change the IQN name of your ESX using the following command: `esxcli iscsi adapter set -A vmhba64 -n iqn.1998-01.com.vmware:esx301:1013172761:64`
    5. Stop the TSH SSH service.
