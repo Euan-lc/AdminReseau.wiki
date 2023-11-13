@@ -87,7 +87,7 @@
 
 #### Set up a unified strategy for a password complexity policy   
 
-   1. In the "Group Policy Management Editor", go to "Password Policy" using the image shown below and Edit your policy as you wish. For example we use a 3 characters "Minimum password length" to give the user "Antoine" the chosen password "caca".
+   1. In the "Group Policy Management Editor", go to "Password Policy" using the image shown below and Edit your policy as you wish.   
 
    <details>
    
