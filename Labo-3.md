@@ -21,10 +21,21 @@
 5. Add the user to the group.
 
    <details>
-   1. Go to user properties.
-   2. Select the "Member of" tab.
-   3. Click "Add"
-   4. Select "étudiants" group
+
+   1. Right-click on your user.
+
+   2. Add to a group
+
+   3. Enter the group's name
+   
+   ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/629f144e-6573-4a46-a5c7-b3ec9a7ae081)
+
+   4. Vous pouvez verifiez si votre utilisateur est bien dans le groupe. Clicker pour voir les propriétés de votre groupe et regardez dans l'onglet "Members"
+
+   ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/bb7878ac-7017-4893-ac82-844becf55861)
+
+
+
    </details>
 
 ## 2. Gestion de domaine
