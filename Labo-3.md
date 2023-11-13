@@ -57,8 +57,43 @@
 
 ## 2. Gestion de domaine
 
-1. 
+### With the help of GPO, set up a unified strategy for the NTP parameters and for a password complexity policy.   
 
+#### Set up a unified strategy for the NTP parameters
+
+   1. In the "Server Manager", click on "Tools" and on "Group Policy Management".
+   <details>
+   
+   ![Capture d’écran 2023-11-13 141257](https://github.com/Euan-lc/AdminReseau/assets/115147258/8c045085-a213-48de-8f9a-1475141ef696)
+   
+   </details>
+   
+   2. In the "Group Policy Management", click on "Group Policy Objects", select "Default Domain Policy" => right click => "Edit".
+   <details>
+
+   ![Capture d’écran 2023-11-13 141212](https://github.com/Euan-lc/AdminReseau/assets/115147258/77be2783-1357-4d9f-a35a-b3c07a3e0674)
+
+   </details>
+   
+   3. In the "Group Policy Management Editor", go to "Time Providers" using this route => "Computer Configuration/Policies/Administrative Templates: Policy definitions/System/Windows Time Service/Time Providers"
+
+  4. In "Time Providers" go to "Enable Windows NTP Client" and "Enable Windows NTP Server" tick "Enable" and then click on "Apply" => "OK". Once this is done click on "Configure Windows NTP Client". Configure it like the image shown below then click "Apply" => "OK".   
+
+   <details>
+
+   ![Capture d’écran 2023-11-13 140718](https://github.com/Euan-lc/AdminReseau/assets/115147258/75aa3225-3a37-43aa-a6d5-719870921207)
+
+   </details>
+
+#### Set up a unified strategy for a password complexity policy   
+
+   1. In the "Group Policy Management Editor", go to "Password Policy" using the image shown below and Edit your policy as you wish. For example we use a 3 characters "Minimum password length" to give the user "Antoine" the chosen password "caca".
+
+   <details>
+   
+   ![Capture d’écran 2023-11-13 140547](https://github.com/Euan-lc/AdminReseau/assets/115147258/c9c6bebe-3bf6-4430-a0d8-10cd76ae53a1)
+
+   </details>
 ## 3. Scripting
 
 1. [Based on a CSV whose structure you define and document, automatically create Active Directory user accounts](https://github.com/Euan-lc/AdminReseau/wiki/Script-NewADUsers.ps1)
