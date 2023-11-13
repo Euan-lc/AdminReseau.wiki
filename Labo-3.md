@@ -36,6 +36,22 @@
 
    </details>
 
+6. Configure the AD server as your DNS server.
+   <details>
+
+   1. Configure the AD server as a DNS server in the Windows client. Go to the "Network and Internet" status settings.
+
+   2. Click on "Change adapter option" and go to the "Ethernet" properties. You must have administrator rights.
+
+   3. Go to the "Internet Protocol Version 4" properties and enter the IP address of your DNS server in the Active Directory.
+   
+   ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/e1a8a055-2301-422a-9c53-cd3a49b1fa8a)
+
+   4. You should then be able to find it in the server's ADUC console. Move it to the "computers" OU.
+   
+   ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/ac1c4417-4bac-4ed4-91de-e13795f3c9f3)
+
+   </details>
 
 
 ## 2. Gestion de domaine
