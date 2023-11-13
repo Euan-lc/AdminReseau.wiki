@@ -34,9 +34,9 @@
 
    ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/bb7878ac-7017-4893-ac82-844becf55861)
 
-
-
    </details>
+
+
 
 ## 2. Gestion de domaine
 
