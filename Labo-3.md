@@ -48,7 +48,7 @@
    
    ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/e1a8a055-2301-422a-9c53-cd3a49b1fa8a)
 
-   4. You should then be able to find it in the server's ADUC console. Move it to the "computers" OU.
+   4. You should then be able to find it in the server's ADUC console in the "Computers" folder. Move it to the "computers" OU.
    
    ![image](https://github.com/Euan-lc/AdminReseau/assets/114523210/ac1c4417-4bac-4ed4-91de-e13795f3c9f3)
 
