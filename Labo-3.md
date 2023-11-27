@@ -94,6 +94,27 @@
    ![Capture d’écran 2023-11-13 140547](https://github.com/Euan-lc/AdminReseau/assets/115147258/c9c6bebe-3bf6-4430-a0d8-10cd76ae53a1)
 
    </details>
+
+### RDP
+1. In the server manager, under local server, click on remote desktop.
+2. Set it to enabled.
+3. Under tools, select Local Security Policy.
+4. Navigate to Local Policies > User Rights Assignments and select "Allow log on through remote directory services"
+
+<details>
+![image](https://github.com/Euan-lc/AdminReseau/assets/116933854/61d55ecb-7dd9-4c1a-b231-f04456abc053)
+</details>
+
+5. Add the "Etudiants" group.
+6. You should now be able to connect to machines on this network using rdp if you are in the "Etudiants" security group.
+
+<details>
+<summary>proof it works</summary>
+
+<img width="491" alt="rdp_DC" src="https://github.com/Euan-lc/AdminReseau/assets/116933854/363e3114-88c5-4b58-8f4e-9232140e4a4b">
+
+</details>
+
 ## 3. Scripting
 
 1. [Based on a CSV whose structure you define and document, automatically create Active Directory user accounts](https://github.com/Euan-lc/AdminReseau/wiki/Script-NewADUsers.ps1)
