@@ -162,5 +162,10 @@
 
 </details>
 
+# 3. Execution automatique
+
+See [Labo 3](https://github.com/Euan-lc/AdminReseau/wiki/Labo-4) point 4. Change 5.e to C://SharedFolder.
+
+Do the same for the second script.
 
 
