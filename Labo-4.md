@@ -70,6 +70,18 @@
 
 ![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/49442fcc-f221-4f27-9281-b88686d900fe)   
   
+</details>  
+<details>
+<summary>Write "HR" for the share name and click on "Permissions"</summary>
+
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/9cd7a2d8-4146-45dd-b951-9adf34e03b1e)
+
+</details>
+<details>
+<summary>Connect to the User added to the "HR" group, go in the file explorer and click on "Network". A message should appear to enable file sharing, click on the message. A pop up will appear on screen to ask for permissions to unlock the feature. Use the Administrator credentials to allow access</summary>
+
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/d7b705b5-005b-483d-9d93-65bd1d6bf8e4)
+ 
 </details>   
 
 ## Creation of the two .csv files   
