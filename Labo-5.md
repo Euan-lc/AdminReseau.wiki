@@ -1,7 +1,9 @@
 ## Configure a second host   
 <details>
-Go to Proxmox and press F2 and insert your login and password on the second host     
+<summary>Go to Proxmox and press F2 and insert your login and password on the second host</summary>  
+  
 ![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/8d29764e-4b8b-4ce6-ae02-86d33bcad162) 
+
 </details>
 <details>  
 Change the ip to have a different one than the other network, in our case we chose 172.31.203.130       
