@@ -34,6 +34,15 @@ Create a iSCSI adapter stockage
 Configure it like shown below, for the dynamic target, use the .1 of the SAN IPv4 IP and configure CHAP with a name and password      
 ![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/ecf4561c-9bf4-4fdc-bffb-0ca9823f6d9f)
 
+## vCenter   
+Change the host file   
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/b44ed064-e864-43e5-873a-6281c29e5cbd)   
+add the the two last lines   
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/40b49112-532b-421b-a581-002857d7768e)   
+If the everything is correct, you should arrive on this site [vCenter](https://vcenter.ephec-ti.labo/)     
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/d5f493fa-7378-4298-8f29-01ed52dce06d)   
+
+
 
 
 
