@@ -41,6 +41,53 @@ add the the two last lines
 ![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/40b49112-532b-421b-a581-002857d7768e)   
 If the everything is correct, you should arrive on this site [vCenter](https://vcenter.ephec-ti.labo/)     
 ![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/d5f493fa-7378-4298-8f29-01ed52dce06d)   
+Click on "LANCER VSPHERE CLIENT" and log in with the proxmox ids   
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/557c1955-d341-47b9-895d-feb0ddf0083d)   
+Click on "Labo" -> "ACTIONS" -> "Nouveau cluster"   
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/4db19c5c-f6d3-4e42-a3e5-341a68168c2e)   
+Give him a name, in our case our group number and activate "vSphere DRS" and "vSphere HA"   
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/672bb2b5-ef72-40b8-8dc4-5eeb991fc6e3)   
+Go to the newly created cluster and add new hosts   
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/8c078b24-2150-427d-aa13-4f276f3b46cc)   
+Add the ip, username and password from the esxi hosts   
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/10b39938-deae-46d5-93a7-6591005ecb67)   
+Select both hosts and click "OK"   
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/29ae4616-3e14-46e7-92e0-1b69c3b45d9c)  
+Click on "SUIVANT"   
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/f3bc59de-dfb5-4123-8137-4ba5184ded36)   
+And then "TERMINER"    
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/8da8d616-389f-433f-8216-8a38ce7f3e56)   
+Click on the latest host and go to "Configurer" -> "Adaptateurs VMkernel" -> Click on the three dots -> Click on "Modifier"   
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/5671727c-c8e0-4e35-8412-dda88d4915d5)   
+Select "vMotion" and click on "OK"   
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/7fec4228-bf53-43a8-9955-0c1c5e48a7b5)
+You will then see that for the other one the vMotion square is grayed out   
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/734b4382-4db5-4950-9a2c-85e0eaf9ce19)   
+To fix that you need to go to your first esxi host, for us on 172.31.203.30. Go to "NIC VMkernel" and click on "vmk1" with the group port vMotion     
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/fd832737-b9fd-4266-be87-19bc36cc5c2f)   
+Click on "Actions" -> "Supprimer"   
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/4e476c32-dfdc-4483-bf86-785ac46c031e)   
+You should then see on the "vSphere client" that you can select the vMotion square for the first host   
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/471dc4cd-d6f1-45e3-b7b7-35726f1f3ecb)   
+You can then verify that you are able to move the VMs between the hosts by going to one of your machines and click on "Migrer"   
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/0b44f091-1665-453f-9320-31f8c63f1737)   
+Select "Modifier uniquement la ressource de calcul" and click "Next"   
+![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/2c68ca38-0bba-48ba-8d6a-48ee2306bec8)    
+   
+
+ 
+
+ 
+ 
+
+
+
+
+
+
+   
+
+
 
 
 
