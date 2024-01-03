@@ -1,11 +1,10 @@
-Press F2 and insert your login and password   
+## Configure a second host   
+Go to Proxmox and press F2 and insert your login and password on the second host     
 ![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/8d29764e-4b8b-4ce6-ae02-86d33bcad162)   
-
-
 Change the ip to have a different one than the other network, in our case we chose 172.31.203.130       
 ![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/46f66bb1-9956-4243-a57a-07018614d9d7)   
 
-Add Switches       
+Connect to the Esxi of the second host and add Switches          
 ![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/98b72779-f3dd-436d-b450-5966c7676018)
 Switch VMs vmnic3   
 ![image](https://github.com/Euan-lc/AdminReseau/assets/115147258/4f59fb44-7fb4-40e8-83ee-d23fab0b5fe3)     
